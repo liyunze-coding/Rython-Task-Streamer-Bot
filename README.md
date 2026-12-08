@@ -2,6 +2,10 @@
 
 <img src="./images/chat-task-tic-thumbnail_1.1.1.jpg" height="200" alt="Chat-Task-Tic Overlay Preview"/>
 
+# NEWER VERSION AVAILABLE!
+
+Though this still works, there is a new version of the task-bot that you should consider upgrading to:  [rython-task-bot-v2](https://github.com/liyunze-coding/rython-task-bot-v2)
+
 ---
 
 <!-- directory -->
